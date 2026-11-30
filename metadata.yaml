@@ -1,0 +1,43 @@
+# Application Metadata
+
+app_name: Book Library
+package_name: com.example.book_library
+version: 1.0.0
+build_number: 1
+
+description: >
+  A beautiful book library application with Apple Liquid Glass design.
+  Search millions of books, save favorites, and explore by categories.
+
+features:
+  - Google Books API integration
+  - Liquid Glass UI design
+  - Favorites management
+  - Category browsing
+  - Detailed book information
+  - Preview links
+  - Smooth animations
+  - Local storage
+
+tech_stack:
+  - Flutter 3.0+
+  - Dart 3.0+
+  - Google Books API
+  - SharedPreferences
+  - Material Design 3
+
+platforms:
+  - Android
+  - iOS
+
+target_audience:
+  - Book lovers
+  - Students
+  - Researchers
+  - General readers
+
+design_inspiration:
+  - Apple iOS design language
+  - Glassmorphism
+  - Modern gradients
+  - Smooth animations
